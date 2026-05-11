@@ -1,0 +1,20 @@
+{
+  "name": "markedit-prosemark",
+  "version": "1.0.0",
+  "description": "ProseMark WYSIWYM editor for MarkEdit",
+  "main": "dist/markedit-prosemark.js",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build --watch"
+  },
+  "keywords": ["markedit", "prosemark", "wysiwym", "markdown"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vite": "^5.4.11"
+  },
+  "dependencies": {
+    "markedit-api": "https://github.com/MarkEdit-app/MarkEdit-api#v0.22.0"
+  }
+}
